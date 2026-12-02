@@ -1,6 +1,6 @@
 # Latest NLP surveillance signals
 
-- **Date du scan (UTC)** : 2026-11-30T19:27:32.853911+00:00
+- **Date du scan (UTC)** : 2026-12-02T02:56:33.610969+00:00
 - **Statut de l’aspiration** : **FAIL-CLOSED**
 
 ## Résumé de l’ingestion
